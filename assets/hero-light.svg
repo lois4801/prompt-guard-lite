@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="prompt-guard-lite">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF7F8"/>
+      <stop offset="100%" stop-color="#F6F1F6"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9D174D">
+        <animate attributeName="stop-color" values="#9D174D;#6D28D9;#BE123C;#9D174D" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="55%" stop-color="#6D28D9">
+        <animate attributeName="stop-color" values="#6D28D9;#BE123C;#9D174D;#6D28D9" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#BE123C">
+        <animate attributeName="stop-color" values="#BE123C;#9D174D;#6D28D9;#BE123C" dur="9s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0; 1 0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="card"><rect x="1" y="1" width="998" height="238" rx="28"/></clipPath>
+    <clipPath id="titleReveal">
+      <rect x="70" y="78" width="0" height="62">
+        <animate attributeName="width" values="0;860;860" keyTimes="0;0.42;1" dur="2.4s" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="240" rx="28" fill="url(#bg)"/>
+    <rect width="1000" height="240" fill="url(#sheen)" opacity="0.35"/>
+    <circle cx="860" cy="58" r="46" fill="#FCE7F3" opacity="0.95">
+      <animate attributeName="cy" values="58;50;58" dur="6s" repeatCount="indefinite"/>
+    </circle><circle cx="930" cy="150" r="28" fill="#EDE9FE" opacity="0.95">
+      <animate attributeName="cy" values="150;142;150" dur="7s" repeatCount="indefinite"/>
+    </circle><circle cx="800" cy="176" r="18" fill="#FFE4E6" opacity="0.95">
+      <animate attributeName="cy" values="176;168;176" dur="8s" repeatCount="indefinite"/>
+    </circle><circle cx="948" cy="78" r="12" fill="#FAF5FF" opacity="0.95">
+      <animate attributeName="cy" values="78;70;78" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="1" y="1" width="998" height="238" rx="28" fill="none" stroke="rgba(76,29,61,0.12)" stroke-width="1.5"/>
+    <g transform="translate(36,36)">
+      <rect width="40" height="40" rx="12" fill="rgba(157,23,77,0.08)" stroke="rgba(76,29,61,0.12)"/>
+      <g transform="translate(2,2)" fill="none" stroke="#9D174D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 5l13 5v9c0 8-5.5 13.5-13 16C12.5 32.5 7 27 7 19v-9z"/><path d="M20 14v8M20 26h.01"/></g>
+    </g>
+    <text x="88" y="62" fill="#9D174D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.4">PROMPT-GUARD-LITE  ·  PROMPT SECURITY</text>
+    <text x="76" y="124" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="720" letter-spacing="-0.6" clip-path="url(#titleReveal)">prompt-guard-lite</text>
+    <rect x="76" y="142" width="168" height="2" rx="1" fill="#6D28D9" opacity="0.85"/>
+    <text x="78" y="168" fill="#4C1D3D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="560" opacity="1">Prompt Injection &amp; Jailbreak Signals<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.180;0.230;0.985;1" dur="12.80s" repeatCount="indefinite"/></text><text x="78" y="168" fill="#4C1D3D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="560" opacity="0">Unicode Normalization<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.250;0.270;0.430;0.480;1" dur="12.80s" repeatCount="indefinite"/></text><text x="78" y="168" fill="#4C1D3D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="560" opacity="0">Weighted Risk Score 0–100<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.500;0.520;0.680;0.730;1" dur="12.80s" repeatCount="indefinite"/></text><text x="78" y="168" fill="#4C1D3D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="560" opacity="0">ALLOW, WARN, or BLOCK Verdicts<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.750;0.770;0.930;0.980;1" dur="12.80s" repeatCount="indefinite"/></text>
+
+  </g>
+</svg>
